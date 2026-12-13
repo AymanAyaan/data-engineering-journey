@@ -1,3 +1,4 @@
+<img width="561" height="188" alt="Screenshot 2026-12-12 102211" src="https://github.com/user-attachments/assets/07e98af6-c83e-4805-b0dc-e92ae8722324" />
 # Module 6 Assignment: Config-Driven Sales Reporting CLI
 
 ## 1. Exact Commands to Run from a Fresh Clone
